@@ -50,13 +50,3 @@ These parameters should be adjusted according to species, tissue source, sequenc
 For human data, mitochondrial genes usually start with MT-.
 
 For mouse data, mitochondrial genes usually start with mt-.
-
-
-这个文件用于记录关键分析参数，方便后续：
-
-```text
-论文方法学撰写；
-项目交接；
-代码复现；
-文章返修；
-课题组内部检查。
