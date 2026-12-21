@@ -43,3 +43,10 @@ Marker gene analysis
 only.pos = TRUE
 min.pct = 0.25
 logfc.threshold = 0.25
+
+Notes
+These parameters should be adjusted according to species, tissue source, sequencing depth and biological question.
+
+For human data, mitochondrial genes usually start with MT-.
+
+For mouse data, mitochondrial genes usually start with mt-.
